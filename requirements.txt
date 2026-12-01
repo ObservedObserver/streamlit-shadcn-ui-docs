@@ -1,5 +1,6 @@
 numpy
 pandas
+# Versions verified together on the Python 3.10 documentation host.
 streamlit==1.60.0
 starlette==1.3.1
 streamlit-shadcn-ui==1.6.0
