@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.6.0 - 2026-12-01
+
+- Elements can display a static Table and all six Chart families inside a
+  panel. The Charts example pairs a summary chart with a detail table.
+- A new Sheet open request lets a Data Table row action open its editor
+  directly. The records example validates names, keeps failed edits available,
+  and restores saved values when an edit is canceled.
+- A two-step report setup example uses native Streamlit form submission,
+  Elements fields, and a session draft for back navigation.
+- Data Table checks the row limit before converting oversized DataFrames and
+  reads at most 1,001 rows from iterators. Elements uses its existing node
+  index to check the tree size as children are added.
+- Pull requests and pushes to main run Python and frontend checks. Chromium
+  exercises the record editor, chart and table tabs, and report setup form.
+
+Before the version bump, local acceptance covered 116 Python tests, 150
+frontend tests, and 66 browser cases across Chromium, Firefox, and WebKit.
+All 56 documentation pages ran against a development wheel installed outside
+the checkout. See the [1.6.0 release notes](docs/releases/1.6.0.md).
+
 ## 1.5.0 - 2026-11-07
 
 ### Added
