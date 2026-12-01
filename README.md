@@ -11,15 +11,13 @@ The main repository is the source of truth for `Home.py`, `site_pages/`,
 The app uses Streamlit Components V2 with checked-in shadcn source backed
 by Base UI. It requires Python 3.10 or newer and Streamlit 1.60 or newer.
 
-The 1.5.0 documentation update adds Sheet, Item, an interactive Data Table,
-and Tabs, Accordion, Collapsible and Scroll Area composition in Elements.
-The Data Table example opens a Sheet to edit and save a record. The catalog
-contains 49 documented components.
+Version 1.6.0 includes three examples. A Data Table row action opens a Sheet
+editor, the Charts page pairs a summary chart with a detail table, and the
+Report setup form preserves a draft across two steps.
+See the [1.6.0 release notes](docs/releases/1.6.0.md).
 
-The examples pin the published `streamlit-shadcn-ui==1.5.0` package. The
-documentation host pins Streamlit 1.60.0 and Starlette 1.3.1, the combination
-used for P0 acceptance. The [promotion checklist](docs/p0-promotion.md) tracks
-the separate installed-package and live-site verification.
+The examples use the published `streamlit-shadcn-ui==1.6.0` package with
+Streamlit 1.60.0 and Starlette 1.3.1.
 
 ## Installation
 
